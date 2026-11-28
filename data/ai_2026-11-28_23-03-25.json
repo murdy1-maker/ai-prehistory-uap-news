@@ -1,0 +1,37 @@
+[
+  {
+    "title": "Google researchers show a change log lets AI agents keep improving their own harness across models",
+    "link": "https://completeaitraining.com/news/google-researchers-show-a-change-log-lets-ai-agents-keep-imp/",
+    "description": "A Google Cloud AI, Google DeepMind and Penn State paper finds that giving an AI optimizer a memory of past harness changes, with reasons and results, lifts office-task scores from 73.9 to 84.8 after switching models, while DeepMind says agents already run Gemini experiments.",
+    "source_id": "completeaitraining",
+    "pubDate": "2026-11-28 11:02:17"
+  },
+  {
+    "title": "Teachers remake classrooms in AI age",
+    "link": "https://nptelegraph.com/article_9522820c-77cc-521e-8921-7e99b16513f7.html",
+    "description": "In the artificial intelligence capital of the world, sixth-grade humanities teacher Tristen Chang is designing her classroom so students can't rely on chatbots.",
+    "source_id": "nptelegraph",
+    "pubDate": "2026-11-28 11:01:39"
+  },
+  {
+    "title": "Firebase Robo test alternative: let an AI agent explore your app",
+    "link": "https://dev.to/mobilebox/firebase-robo-test-alternative-let-an-ai-agent-explore-your-app-1ipk",
+    "description": "We build Mobilebox, a cloud Android phone service, and the third option below is ours. If Robo tests were your only Android test, Google has no direct replacement for them yet. Firebase Test Lab shuts down on 30 September 2027, and the migration guide for its successor lists Android instrumentation and iOS XCTest as the test types its Preview runs. Robo isn't on that list. This is as of 24 November 2026, from Google's Test Lab deprecation FAQ, the Device Run migration guide and Run a Robo test. If Google adds Robo later, most of this post stops mattering. What you lose Robo needed an APK and nothing else. Google's own description: it \"analyzes the structure of your app's user interface (UI) and then explores it methodically, automatically simulating user activities\". It repeated the same actions in the same order on the same device configuration, and left logs, annotated screenshots, a video and a crawl graph of the screens it reached. The repeatability is the part that's hardest to get back. After 30 September 2027 no workflow runs on Test Lab. Its successor, the Developer Device Platform, has Device Run for tests, the Device Streaming API for using real Android devices interactively, and agent skills that let a coding agent find, reserve and use a device. The agent skills are in Preview. Three ways to replace a Robo run Write instrumentation tests and run them on Device Run. If you need the same regression suite on real device models every release, this is the closest match. You now maintain test code you didn't need before. Use the Developer Device Platform's agent skills, if you want a coding agent exploring on a real Pixel and can live with a Preview. Let a coding agent explore the app on a cloud phone. No test code, and it takes instructions Robo never did, like \"sign in with this test account, then add an item to the cart\". The catch is repeatability, more on that below. What option 3 looks like for us With our MCP server added to Claude Code, Cursor or Codex, we'd cap the run at 10 minutes so it doesn't wander forever: Create a Mobilebox phone and install https://example.com/app-debug.apk. Explore the app for at most 10 minutes: open every screen you can reach from the start screen, press back to return, and try each form once. After each step, check app_logs for a crash or ANR. At the end, list the screens you reached, every crash with its log lines, and a screenshot of each problem. Then delete the phone. The agent taps through the screens and checks the app's crash and ANR logs after each step; the tools it calls are listed on our app testing page. Where it falls short of Robo An agent doesn't take the same path twice. For a regression you need to reproduce exactly, have it write the steps it found into a test and run that instead. It draws no crawl graph, and it runs on cloud Android phones, not a matrix of physical device models. And you pay for the model's tokens on top of the phone minutes. If you have Robo reports from the last year, the flows where Robo actually caught a crash are the first ones worth writing down, whichever option you pick. Originally published at mobilebox.dev/blog/firebase-robo-test-alternative. Disclosure: we build Mobilebox, one of the services in this post. Written with AI assistance from our own published data; every number carries its date and source, and corrections go to hello@mobilebox.dev.",
+    "source_id": "devto",
+    "pubDate": "2026-11-28 11:01:21"
+  },
+  {
+    "title": "Mathematician: AI helped solve famous problem",
+    "link": "https://nptelegraph.com/article_b3659b8f-1ef8-50e9-82ff-6172b41e3f2c.html",
+    "description": "A mathematician at artificial intelligence company Anthropic says he used the company's Claude chatbot to prove one of the most famous unsolved problems in mathematics, potentially ending a nearly 170-year search for an answer.",
+    "source_id": "nptelegraph",
+    "pubDate": "2026-11-28 11:01:16"
+  },
+  {
+    "title": "Teachers remake classrooms in AI age",
+    "link": "https://martinsvillebulletin.com/article_42ed02e3-1a9a-5690-9aeb-8824aad5e72c.html",
+    "description": "In the artificial intelligence capital of the world, sixth-grade humanities teacher Tristen Chang is designing her classroom so students can't rely on chatbots.",
+    "source_id": "martinsvillebulletin",
+    "pubDate": "2026-11-28 11:00:41"
+  }
+]
