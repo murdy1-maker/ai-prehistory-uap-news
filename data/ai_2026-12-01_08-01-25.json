@@ -1,0 +1,37 @@
+[
+  {
+    "title": "AI Investment Wobbles Inform Monetary Policy Decisions",
+    "link": "https://politicalwire.com/2026/11/30/ai-investment-wobbles-inform-monetary-policy-decisions/",
+    "description": "\u201cRight now, elevated inflation is America\u2019s predominant economic problem, hence a likely interest rate hike next week,\u201d Axios reports. \u201cBut Fed leaders also have to look around the corner and set interest rate policy based on where they think the economy is heading, not where it\u2019s been.\u201d \u201cAnd to the degree to which the AI [\u2026]",
+    "source_id": "politicalwire",
+    "pubDate": "2026-11-30 20:00:28"
+  },
+  {
+    "title": "Hands-On: Build a Least-Privilege Sandbox for AI Agents on Kubernetes",
+    "link": "https://dzone.com/articles/kubernetes-ai-agent-security",
+    "description": "The Problem in One Section A production AI agent is a process that reads data, calls tools, and writes things \u2014 at machine speed, along action sequences nobody enumerated in advance. When we put that process on Kubernetes, the instinct is to hand it a service account with broad permissions and move on. The result is a principal with standing access that nobody reviews and a blast radius nobody scoped. Least privilege for agents is not a philosophy. It is a set of mechanisms, and Kubernetes already ships most of them: short-lived audience-bound tokens, RBAC, admission-enforced pod security, and network policy. In this lab, those mechanisms are five concrete enforcement points: projected tokens, TokenReview verification, the broker allowlist, the publish budget, and NetworkPolicy. The missing piece in most deployments is not the primitive \u2014 it is the pattern that wires them together. This tutorial builds that pattern as a reference implementation you can run in about 30\u201345 minutes, then tests every control the way an adversary would probe it.",
+    "source_id": "dzone",
+    "pubDate": "2026-11-30 20:00:10"
+  },
+  {
+    "title": "Escaping AI Surveillance: Why I\u2019m Betting on Offline Knowledge and Local AI",
+    "link": "https://activistpost.com/escaping-ai-surveillance-why-im-betting-on-offline-knowledge-and-local-ai/",
+    "description": "Escaping AI Surveillance For many years, I\u2019ve warned that the surveillance state is not some distant dystopian fantasy \u2014 it is a 200-year project that has only accelerated with artificial intelligence. The phone in your pocket, the laptop on your desk, and increasingly the AI assistant that answers your questions [\u2026] The post Escaping AI Surveillance: Why I\u2019m Betting on Offline Knowledge and Local AI appeared first on Activist Post.",
+    "source_id": "activistpost",
+    "pubDate": "2026-11-30 20:00:00"
+  },
+  {
+    "title": "Apple partners with major publishers to bring news into Siri AI",
+    "link": "https://smallbiztrends.com/apple-partners-with-major-publishers-to-bring-news-into-siri-ai/",
+    "description": "Apple is partnering with major news publishers to power Siri AI answers, adding source links while leaving questions about local coverage, traffic and business impact.",
+    "source_id": "smallbiztrends",
+    "pubDate": "2026-11-30 19:59:54"
+  },
+  {
+    "title": "Anthropic CEO outlines five principles for AI legislation",
+    "link": "https://thehill.com/policy/technology/6249353-anthropic-ceo-proposes-ai-rules/",
+    "description": "Anthropic CEO Dario Amodei outlined his five principles for AI development legislation amid a push in Congress concerning regulation of the emerging technology. Amodei listed the principles for legislation that focus primarily on blocking recursive self-improvement, which prevents AI models from developing without any human input. \u201cWhether an AI system can be misused to carry...",
+    "source_id": "thehill",
+    "pubDate": "2026-11-30 19:59:31"
+  }
+]
