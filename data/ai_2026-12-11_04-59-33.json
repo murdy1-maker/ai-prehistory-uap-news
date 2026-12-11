@@ -1,0 +1,37 @@
+[
+  {
+    "title": "Just Capital Launches New Initiative to Track Corporate AI Actions on Public Priorities",
+    "link": "https://www.globenewswire.com/fr/news-release/2026/12/10/3419503/0/en/just-capital-launches-new-initiative-to-track-corporate-ai-actions-on-public-priorities.html",
+    "description": "Inaugural research looks at what 1,002 large companies have publicly announced about AI, workers, and communities since November 2025",
+    "source_id": "globenewswire_fr",
+    "pubDate": "2026-12-10 16:59:00"
+  },
+  {
+    "title": "US Labor Department investigating AI attacks on unemployment systems",
+    "link": "https://gazette.com/2026/12/10/us-labor-department-investigating-ai-attacks-on-unemployment-systems/",
+    "description": "An artificial intelligence -assisted cyberattack that hit unemployment insurance websites in at least 17 states over the past week is being investigated with a \u201cwhole-of-government response,\u201d the U.S. Department of Labor\u2019s Office of the Inspector General said. In a statement late Wednesday, Inspector General Anthony D\u2019Esposito said federal and state agencies are working together. \u201cWe [\u2026]",
+    "source_id": "gazette",
+    "pubDate": "2026-12-10 16:58:58"
+  },
+  {
+    "title": "AI, trade feature in Miami\u2019s G20 side events",
+    "link": "https://www.socialnews.xyz/2026/12/10/ai-trade-feature-in-miamis-g20-side-events/",
+    "description": "Miami, Dec 10 (SocialNews.XYZ) Universities, policy groups and business representatives are organising discussions on artificial intelligence, energy and international trade across Miami ahead of next week's G20 leaders' summit, with a pre-summit conference scheduled to... The post AI, trade feature in Miami\u2019s G20 side events appeared first on Social News XYZ.",
+    "source_id": "socialnews",
+    "pubDate": "2026-12-10 16:58:25"
+  },
+  {
+    "title": "Markets Rally: The AI Retreat, IPO Boom, Reversal Risks | The Morning Brief Decode",
+    "link": "https://economictimes.indiatimes.com/news/india/markets-rally-the-ai-retreat-ipo-boom-reversal-risks-the-morning-brief-decode/videoshow/136631951.cms",
+    "description": "Indian equities staged a spectacular comeback in November, attracting \u20b91.56 lakh crore in foreign capital. But the rally is already losing steam. Is India benefiting from a global retreat from AI stocks rather than its own economic fundamentals? Is the record \u20b91.77 lakh crore IPO fundraising draining liquidity from the secondary market? And why did investors shrug off the RBI\u2019s surprise 50-basis-point rate hike? In this episode of The Morning Brief Decode, Anirban Chowdhury speaks to The Economic Times Markets Editor Nishanth Vasudevan about the forces driving the Sensex and Nifty, the sustainability of the rally and the red flags investors must watch heading into 2027.",
+    "source_id": "economictimes_indiatimes",
+    "pubDate": "2026-12-10 16:58:01"
+  },
+  {
+    "title": "How I Run Production AI Micro-SaaS Apps & Bots on a $5 VPS",
+    "link": "https://dev.to/kenliten/how-i-run-production-ai-micro-saas-apps-bots-on-a-5-vps-4ek9",
+    "description": "1. The Pre-Revenue Cloud Tax The modern developer stack has a nasty default: stacking PaaS providers before validating demand. You spin up Next.js on Vercel, a small managed Postgres or MongoDB cluster on Supabase or Atlas, an Upstash Redis instance, and maybe an automation worker on Render. Before acquiring your first paying customer, you are burning $80 to $200 every single month just to keep the lights on. Worse, if a malicious crawler or aggressive search engine bot scrapes your serverless functions, you risk receiving an arbitrary four-figure bandwidth invoice overnight. A flat $5/mo VPS completely flips this dynamic. Your downside is capped at exactly $60/year. Your compute, database, and background workers share the same high-speed internal loopback interface, eliminating network latency and metered API egress. 2. The Minimal Production Stack You do not need Kubernetes, auto-scaling groups, or microservices for an indie SaaS serving its first 1,000 users. The entire stack fits reliably on 1 GB of RAM with proper resource constraints: Edge / Ingress: Nginx acting as a reverse proxy, handling SSL termination via Certbot, and enforcing per-IP rate limits to deflect spam and scrapers. Process Management: Node applications and background workers managed via PM2 or lightweight Docker Compose, configured with strict --max-memory-restart boundaries. Database & Persistence: Co-located PostgreSQL or MongoDB running directly on the host or inside a container, persisted to local storage. Automated Off-Site Backups: A shell script triggered via nightly cron that runs a database dump, compresses the archive with gzip, and ships it directly to an S3-compatible cold storage bucket for pennies per year. 3. Keeping AI Costs Near $0 Building an \"AI SaaS\" does not mean you have to route every click to an OpenAI endpoint. That is how early-stage builders burn through their runways without gaining traction. To keep margins healthy: Build Client-Side Lead Magnets: Offer interactive calculators, schema validators, client-side formatters, or local heuristics that run 100% in the user's browser using vanilla JavaScript. These provide immediate utility and capture leads with zero server compute and zero LLM token consumption. Gated LLM Ingestion: Restrict actual LLM API calls strictly to authenticated, paid tiers or tightly capped usage pools protected by Redis token buckets. Model Right-Sizing: Use fast, affordable models for intermediate parsing, and reserve expensive flagship models exclusively for final-step value generation. Use Gemini credits to validate: If you (like me) are paying Google One you get free AI credits every month, so, your validation stage can absolutely translate to $0/month in AI tokens if you know how to do it. 4. Shipping Faster with AI Without Creating a Maintenance Monster Using AI coding assistants to write code often leads developers to paste unvetted boilerplate that creates maintenance debt. Instead, leverage AI strictly for deterministic infrastructure and glue code: Prompt LLMs to generate hardened Nginx site configurations, complete with security headers and rate-limiting blocks. Have LLMs scaffold clean systemd services or Docker Compose files with precise CPU and memory reservation flags. Standardize on a single, reproducible base VPS image so that shipping your next micro-SaaS is simply a matter of cloning a template repository, running a single deploy script, and mapping the domain. 5. Beta Reader Access I am packaging my exact configuration files, backup automation scripts, rate-limiting rules, and starter architecture into a compact, practical kit called 5DollarSaaS. If you are currently building or maintaining a side project and want a free beta copy this weekend in exchange for blunt, constructive feedback: leave a comment below with your current tech stack and what you are paying monthly for hosting.",
+    "source_id": "devto",
+    "pubDate": "2026-12-10 16:57:13"
+  }
+]
