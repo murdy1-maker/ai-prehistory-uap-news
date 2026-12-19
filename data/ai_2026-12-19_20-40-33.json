@@ -1,0 +1,37 @@
+[
+  {
+    "title": "Second Google Engineer Resigns Publicly Amid AI Concerns",
+    "link": "https://english.aawsat.com/node/5354467",
+    "description": "A second Google engineer has resigned because of concerns about artificial intelligence safety. Neel Nanda, who said he ran Google's interpretability team for three years, said on social media Friday that he doesn't think the field is on track to solve AI safety or interpretability in time. Interpretability refers to the ability to understand what happens inside AI models. \u201cAI is going too fast,\u201d Nanda wrote on X. \u201cWe urgently need to slow AI development and speed up safety. I\u2019m shifting focus to buying us time,\u201d The Associated Press quoted him as saying.",
+    "source_id": "aawsat",
+    "pubDate": "2026-12-19 08:38:22"
+  },
+  {
+    "title": "Top AI Researcher Resigns From Google DeepMind Citing Safety Fears",
+    "link": "https://www.rediff.com/news/report/indian-origin-researcher-resigns-from-google-over-ai-safety/20261219.htm",
+    "description": "An Indian-origin AI researcher, Neel Nanda, has resigned from Google DeepMind, warning that the rapid advancement of AI models is outpacing efforts to ensure their safety. He believes the field is not on track to address AI safety and interpretability in time, advocating for a slowdown in AI development.",
+    "source_id": "rediff",
+    "pubDate": "2026-12-19 08:37:09"
+  },
+  {
+    "title": "Kalmantic AI Labs Open-Sources KalGateway, an AI Gateway With Just 48 Microseconds of Measured Median Overhead",
+    "link": "https://www.financialcontent.com/article/marketersmedia-2026-12-19-kalmantic-ai-labs-open-sources-kalgateway-an-ai-gateway-with-just-48-microseconds-of-measured-median-overhead",
+    "description": "The Rust-based gateway handles LLM, MCP and A2A traffic, processes nearly 16,000 requests per second in a synthetic benchmark, and gives teams per-key visibility and control over AI usage. Kalmantic is releasing the source code and benchmark together.",
+    "source_id": "financialcontent",
+    "pubDate": "2026-12-19 08:36:40"
+  },
+  {
+    "title": "Indian-origin researcher resigns from Google, warns AI safety falling behind rapid development",
+    "link": "https://www.ptinews.com/story/national/indian-origin-researcher-resigns-from-google-warns-ai-safety-falling-behind-rapid-development/4372400",
+    "description": null,
+    "source_id": "ptinews",
+    "pubDate": "2026-12-19 08:36:01"
+  },
+  {
+    "title": "225,166 Shares of First Trust Nasdaq Artificial Intelligence and Robotics ETF $ROBT Acquired by Raymond James Financial Inc.",
+    "link": "https://www.defenseworld.net/2026/12/19/225166-shares-of-first-trust-nasdaq-artificial-intelligence-and-robotics-etf-robt-acquired-by-raymond-james-financial-inc.html",
+    "description": "Raymond James Financial Inc. purchased a new stake in shares of First Trust Nasdaq Artificial Intelligence and Robotics ETF (NASDAQ:ROBT \u2013 Free Report) during the 3rd quarter, according to the company in its most recent disclosure with the Securities & Exchange Commission. The fund purchased 225,166 shares of the company\u2019s stock, valued at approximately $13,337,000. [\u2026]",
+    "source_id": "defenseworld",
+    "pubDate": "2026-12-19 08:34:55"
+  }
+]
