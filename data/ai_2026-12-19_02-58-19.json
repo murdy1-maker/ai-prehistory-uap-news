@@ -1,0 +1,37 @@
+[
+  {
+    "title": "The AI boom could come with a rate-hike bill, Fed\u2019s Williams warns",
+    "link": "https://digg.com/world-business/u972ose9",
+    "description": "AI investment is pushing up prices, Williams says, but he hasn\u2019t put a number on likely further rate increases.",
+    "source_id": "digg",
+    "pubDate": "2026-12-18 14:57:27"
+  },
+  {
+    "title": "Hackers Target AI Gateways to Steal OpenAI API Keys and AWS Cloud Credentials",
+    "link": "https://cybersecuritynews.com/ai-gateways/",
+    "description": "An attacker sent 267 requests to an internet-facing AI gateway between October 10 and 16, 2026, in an apparent bid to steal OpenAI API keys, AWS cloud credentials, and other secrets. The campaign, dubbed Mooncrack, targeted LiteLLM proxies and the tool interfaces used by AI agents. The gateway was a honeypot, a monitored system set [\u2026] The post Hackers Target AI Gateways to Steal OpenAI API Keys and AWS Cloud Credentials appeared first on Cyber Security News.",
+    "source_id": "cybersecuritynews",
+    "pubDate": "2026-12-18 14:57:25"
+  },
+  {
+    "title": "Marketing salaries reflect AI premium: What the numbers say",
+    "link": "https://www.marketingdive.com/news/marketing-salaries-reflect-ai-premium-what-the-numbers-say/886288/",
+    "description": "AI, smaller talent pools and specialized skills are making offers for marketing jobs more competitive, per research from Robert Half.",
+    "source_id": "marketingdive",
+    "pubDate": "2026-12-18 14:56:00"
+  },
+  {
+    "title": "AI Cartoon | Uncle Sam: Up the Ladder, Then Pull It Away",
+    "link": "http://www.beijingbulletin.com/news/279511758/ai-cartoon-uncle-sam-up-the-ladder-then-pull-it-away",
+    "description": "The U.S. Congress just passed a bill to ban Chinese cars until at least 2042. Development is every nation's right. But once Uncle Sam climbs to the top, he pulls up the ladder for anyone trying to catch up. Today the ladder is pulled on China. Tomorrow, who's next? Produced by Xinhua Global Service",
+    "source_id": "beijingbulletin",
+    "pubDate": "2026-12-18 14:55:47"
+  },
+  {
+    "title": "AI Cartoon | Uncle Sam: Up the Ladder, Then Pull It Away",
+    "link": "http://www.chinanationalnews.com/news/279511758/ai-cartoon-uncle-sam-up-the-ladder-then-pull-it-away",
+    "description": "The U.S. Congress just passed a bill to ban Chinese cars until at least 2042. Development is every nation's right. But once Uncle Sam climbs to the top, he pulls up the ladder for anyone trying to catch up. Today the ladder is pulled on China. Tomorrow, who's next? Produced by Xinhua Global Service",
+    "source_id": "chinanationalnews",
+    "pubDate": "2026-12-18 14:55:47"
+  }
+]
