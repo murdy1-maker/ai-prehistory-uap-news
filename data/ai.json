@@ -1,37 +1,37 @@
 [
   {
-    "title": "Second Google Engineer Resigns Publicly Amid AI Concerns",
-    "link": "https://english.aawsat.com/node/5354467",
-    "description": "A second Google engineer has resigned because of concerns about artificial intelligence safety. Neel Nanda, who said he ran Google's interpretability team for three years, said on social media Friday that he doesn't think the field is on track to solve AI safety or interpretability in time. Interpretability refers to the ability to understand what happens inside AI models. \u201cAI is going too fast,\u201d Nanda wrote on X. \u201cWe urgently need to slow AI development and speed up safety. I\u2019m shifting focus to buying us time,\u201d The Associated Press quoted him as saying.",
-    "source_id": "aawsat",
-    "pubDate": "2026-12-19 08:38:22"
+    "title": "Major US retailers pull AI chatbot toys after consumer tests yield sex talk and dangerous advice",
+    "link": "https://www.thenewsherald.com/2026/12/19/us-retailers-pull-ai-chatbot-toys/",
+    "description": "Some toys for preschoolers offered suggestions of where to look for matches and knives.",
+    "source_id": "thenewsherald",
+    "pubDate": "2026-12-19 14:42:39"
   },
   {
-    "title": "Top AI Researcher Resigns From Google DeepMind Citing Safety Fears",
-    "link": "https://www.rediff.com/news/report/indian-origin-researcher-resigns-from-google-over-ai-safety/20261219.htm",
-    "description": "An Indian-origin AI researcher, Neel Nanda, has resigned from Google DeepMind, warning that the rapid advancement of AI models is outpacing efforts to ensure their safety. He believes the field is not on track to address AI safety and interpretability in time, advocating for a slowdown in AI development.",
-    "source_id": "rediff",
-    "pubDate": "2026-12-19 08:37:09"
+    "title": "Nations asked citizens to brace for cyber attacks \u2018AI Doomsday\u2019",
+    "link": "https://globalgovernancenews.com/nations-asked-citizens-to-brace-for-cyber-attacks-ai-doomsday/",
+    "description": "By Anjali Sharma WASHINGTON \u2013 Canada on Friday announced that it is the latest country to tell its people to get ready for a digital blackout. Ottawa released a checklist for households. It warned that AI-powered cyberattacks could hit banking, phones, power and other essential services. The message is simple. You may not stop an [\u2026] The post Nations asked citizens to brace for cyber attacks \u2018AI Doomsday\u2019 appeared first on Global Governanace News.",
+    "source_id": "globalgovernancenews",
+    "pubDate": "2026-12-19 14:42:03"
   },
   {
-    "title": "Kalmantic AI Labs Open-Sources KalGateway, an AI Gateway With Just 48 Microseconds of Measured Median Overhead",
-    "link": "https://www.financialcontent.com/article/marketersmedia-2026-12-19-kalmantic-ai-labs-open-sources-kalgateway-an-ai-gateway-with-just-48-microseconds-of-measured-median-overhead",
-    "description": "The Rust-based gateway handles LLM, MCP and A2A traffic, processes nearly 16,000 requests per second in a synthetic benchmark, and gives teams per-key visibility and control over AI usage. Kalmantic is releasing the source code and benchmark together.",
-    "source_id": "financialcontent",
-    "pubDate": "2026-12-19 08:36:40"
+    "title": "Woman falls victim to AI deepfake; experts warn public against unknown calls, online videos",
+    "link": "https://www.abs-cbn.com/news/technology/2026/12/19/woman-falls-victim-to-ai-deepfake-experts-warn-public-against-unknown-calls-online-videos-2240",
+    "description": "Myra Reyes expressed deep concern and shock over how scammers replicated not only her face but also her voice in a new online scam, circulating this holiday season.",
+    "source_id": "abscbn",
+    "pubDate": "2026-12-19 14:40:01"
   },
   {
-    "title": "Indian-origin researcher resigns from Google, warns AI safety falling behind rapid development",
-    "link": "https://www.ptinews.com/story/national/indian-origin-researcher-resigns-from-google-warns-ai-safety-falling-behind-rapid-development/4372400",
-    "description": null,
-    "source_id": "ptinews",
-    "pubDate": "2026-12-19 08:36:01"
+    "title": "Internet Governance Forum closes, calls for inclusive, accountable AI",
+    "link": "https://globalgovernancenews.com/internet-governance-forum-closes-calls-for-inclusive-accountable-ai/",
+    "description": "By Anjali Sharma UNITED NATIONS \u2013 The Internet Governance Forum on Friday concluded in Nairobi with calls for more inclusive, accountable and human-centered approaches to governing emerging technologies, with artificial intelligence transforming the digital landscape while billions of people remain offline. The 21st annual Forum brought together more than 8,000 participants, both in person and [\u2026] The post Internet Governance Forum closes, calls for inclusive, accountable AI appeared first on Global Governanace News.",
+    "source_id": "globalgovernancenews",
+    "pubDate": "2026-12-19 14:37:39"
   },
   {
-    "title": "225,166 Shares of First Trust Nasdaq Artificial Intelligence and Robotics ETF $ROBT Acquired by Raymond James Financial Inc.",
-    "link": "https://www.defenseworld.net/2026/12/19/225166-shares-of-first-trust-nasdaq-artificial-intelligence-and-robotics-etf-robt-acquired-by-raymond-james-financial-inc.html",
-    "description": "Raymond James Financial Inc. purchased a new stake in shares of First Trust Nasdaq Artificial Intelligence and Robotics ETF (NASDAQ:ROBT \u2013 Free Report) during the 3rd quarter, according to the company in its most recent disclosure with the Securities & Exchange Commission. The fund purchased 225,166 shares of the company\u2019s stock, valued at approximately $13,337,000. [\u2026]",
-    "source_id": "defenseworld",
-    "pubDate": "2026-12-19 08:34:55"
+    "title": "WPP COO Devika Bulchandani on why younger professionals may have an edge in the AI era",
+    "link": "https://www.cnbctv18.com/technology/wpp-devika-bulchandani-younger-professionals-ai-era-20057574.htm",
+    "description": "As artificial intelligence reshapes workplace practices, the ability to automate routine tasks and focus on higher-value thinking could become increasingly important. WPP's Devika Bulchandani draws on her son's approach to AI to highlight how younger generations are embracing technology differently from those who entered the workforce before the digital era.",
+    "source_id": "cnbctv18",
+    "pubDate": "2026-12-19 14:33:51"
   }
 ]
