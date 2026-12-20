@@ -1,37 +1,37 @@
 [
   {
-    "title": "Qualcomm Stock Leads The Search For US Chip Winners In AI Infrastructure",
-    "link": "https://biztoc.com/x/8d5764c2b5cd8195",
-    "description": "Markets are suddenly wrestling with the idea of the U.S. government quietly sitting on the shareholder register of giants like Nvidia, using the Treasury's Exchange Stabilization Fund as a backstop for select equities. That possibility can fuel fear of missing out as some investors chase anything\u2026",
-    "source_id": "biztoc",
-    "pubDate": "2026-12-19 23:18:49"
+    "title": "India faces severe water stress, AI data centres may deepen crisis: Journalist P Sainath",
+    "link": "https://assamtribune.com/assam/india-faces-severe-water-stress-ai-data-centres-may-deepen-crisis-journalist-p-sainath-1624141",
+    "description": "He also cautioned that even a shift to solar energy would not offer a complete solution, as meeting the land requirements for such facilities would be difficult.",
+    "source_id": "assamtribune",
+    "pubDate": "2026-12-20 04:26:10"
   },
   {
-    "title": "OpenAI's Skydive Brings Real-Time AI Control to macOS and Windows\u2014Here's How to Wire Your Dev Stack to Keep Up",
-    "link": "https://www.bundle.app/en/technology/openais-skydive-brings-real-time-ai-control-to-macos-and-windowsheres-how-to-wire-your-dev-stack-to-keep-up-68D75617-167F-5402-B2A9-839DA274263D",
-    "description": "OpenAI's Skydive Brings Real-Time AI Control to macOS and Windows\u2014Here's How to Wire Your Dev Stack to Keep Up Dev . 11 Saat \u00d6nce OpenAI's Skydive Brings Real-T",
-    "source_id": "bundle_app",
-    "pubDate": "2026-12-19 23:17:09"
+    "title": "Government To Question Meta Over WhatsApp Blocking Rival AI Assistants Days Before Muse Launch",
+    "link": "https://www.gizbot.com/apps/government-to-call-meta-whatsapp-blocks-rival-ai-assistants-muse-130503.html",
+    "description": "IT Minister Ashwini Vaishnaw says the Centre will call Meta over its restrictive WhatsApp policy that blocked rival AI assistants before Muse launched.",
+    "source_id": "gizbot",
+    "pubDate": "2026-12-20 04:25:07"
   },
   {
-    "title": "OpenAI's Skydive Brings Real-Time AI Control to macOS and Windows\u2014Here's How to Wire Your Dev Stack to Keep Up",
-    "link": "https://dev.to/jakey_zhu/openais-skydive-brings-real-time-ai-control-to-macos-and-windows-heres-how-to-wire-your-dev-stack-464",
-    "description": "OpenAI just took a massive swing at how we actually operate software on a day-to-day basis. Earlier this week, OpenAI introduced Skydive, a real-time computer-use interface inside the ChatGPT desktop app that can watch your screen, listen to your voice, click around, type, and even draw annotations directly over your apps. And right after launching on macOS, OpenAI updated the announcement on December 18 to confirm that Skydive is already live in the Windows ChatGPT desktop app as well. If you've ever tried older computer-use agents and gave up after watching them take ten minutes to click four buttons, Skydive is worth paying close attention to. Instead of the clunky screenshot-wait-click-screenshot loop we've all suffered through, OpenAI rebuilt the pipeline so the desktop app streams a live video feed of the screen alongside a real-time stream of audio tokens straight into the model. Why the shift from screenshots to live video actually matters The headline numbers from OpenAI's Skydive announcement are hard to ignore. OpenAI says Skydive runs more than 10x faster than existing ChatGPT computer-use capabilities overall, and when they measured raw reaction time\u2014seeing something new on screen and clicking based on it\u2014they reported 17x faster response times on the Default tier and 26x faster on the Fastest tier compared to running GPT-6.1 Terra in the previous ChatGPT computer-use setup. On the OSWorld 2.1 desktop software benchmark, OpenAI reported that Skydive hit similar accuracy to GPT-6.1 Terra in the older setup while dropping average task time from around 11 minutes down to roughly 2 minutes. What really clicks for developers, though, isn't just the benchmark speed. It's the interaction model. You don't have to write a giant prompt and pray the agent doesn't go off the rails. You can start talking, switch to typing mid-session, let it circle buttons on an overlay to teach you a tool you rarely touch, or just grab your mouse at any second\u2014Skydive explicitly prioritizes human input over agent input, and you can kill a session instantly with double-Escape, the stop button, or the launch shortcut. On the safety and privacy side, OpenAI notes that Skydive doesn't store or retain the screen video, images, or microphone audio, though it may keep transcripts, text summaries of what was on screen, and action records when safety checks flag a concern. It also pauses to ask for review before sensitive actions like sending messages or permanently deleting files. This builds right on top of OpenAI's recent push into real-world enterprise computer use, including their GPT-6 Astra release and their computer-use collaboration with Ironclad for complex professional workflows. Where developers hit a wall: usage limits and desktop tooling Here is the catch every working engineer notices immediately when reading the fine print. Skydive pulls directly from your ChatGPT and Codex usage allowance. Even on paid plans, OpenAI's own estimates put full-allowance usage at 5 hours per week on Pro 100 or Business Premium, 10 hours per week on Pro 200, and 25 hours per week on Pro 500 Default\u2014or just 2.7 hours per week if you crank Pro 500 up to Fastest. That makes sense for interactive visual desktop control, where you want an assistant guiding you through Figma, spreadsheets, or browser admin panels. For actual day-to-day coding, repo refactoring, terminal workflows, and API automation, burning through a strict weekly desktop cap is the fastest way to get stuck mid-sprint. This is where splitting your workflow pays off. Keep interactive GUI control for the moments you actually need an agent watching your screen, and route your Codex Desktop, CLI, IDE, and API workloads through a dedicated, predictable setup like Ace Data Cloud. Running Codex Desktop and Frontier Models Through One Clean Config If you're already using the ChatGPT Desktop / Codex ecosystem on macOS or Windows, you don't have to juggle separate configs across every tool. According to the Ace Data Cloud ChatGPT Desktop App Setup Guide, Codex Desktop, Codex CLI, and the VS Code extension all read from the same ~/.codex/config.toml file. You point your custom provider at https://api.acedata.cloud/v1, export your ACEDATACLOUD_API_KEY environment variable, set wire_api = \"responses\", and restart the app. From there, your desktop client, terminal CLI, and editor all talk to the same endpoint and show up cleanly in your Usage History. Here is the exact minimal shape from the Codex integration documentation: model_provider = \"acedatacloud\" model = \"gpt-5.4\" [model_providers.acedatacloud] name = \"AceDataCloud\" base_url = \"https://api.acedata.cloud/v1\" env_key = \"ACEDATACLOUD_API_KEY\" wire_api = \"responses\" And if you are building or testing across multimodal and reasoning tasks\u2014like video frame inspection or code generation\u2014you can browse the live Ace Data Cloud model catalog, which includes frontier models like GPT-6.2 Astra and GPT-6.3 Astra alongside OpenAI-compatible /v1/chat/completions, /v1/responses, and /v1/messages endpoints. You can also see a concrete breakdown of how multimodal reasoning and code workflows come together in Ace Data Cloud's post on GPT-6.3 Astra for video and code. For teams or solo devs who jump between Codex, Claude Code, and other terminal or IDE clients all week, Ace Data Cloud's Coding Plan Setup Center and Coding service also let you run Claude Messages, OpenAI Responses, and OpenAI-compatible Chat Completions off a dedicated plan allowance\u2014without accidentally draining your general API balance. The takeaway Skydive is a genuine inflection point for how humans and AI share a screen. Moving from slow, turn-by-turn screenshots to continuous video and voice streams finally makes desktop computer use feel interactive instead of painful. Just don't confuse a great GUI co-pilot with your entire engineering stack. Let Skydive handle the visual desktop tasks when you need a pair of eyes and hands on screen, and back your actual coding agents, desktop Codex setup, and API pipelines with Ace Data Cloud so your workflow stays fast, unified, and under your control. References Ace Data Cloud Development Documentation Ace Data Cloud: ChatGPT Desktop App Setup Guide Ace Data Cloud: Coding Plan Setup Center Ace Data Cloud Blog: How did GPT-6.3 Astra find the frame where the ball touches the racket? Ace Data Cloud Services Ace Data Cloud Models OpenAI: Meet Skydive OpenAI: Advancing computer use with Ironclad OpenAI: GPT-6 Astra: A new generation of intelligence",
-    "source_id": "devto",
-    "pubDate": "2026-12-19 23:17:09"
+    "title": "FPI Inflows Hit \u20b930,683 Crore In December, Strong Fundamentals & Weakening AI Trade May Sustain Foreign Buying",
+    "link": "https://www.freepressjournal.in/business/fpi-inflows-hit-30683-crore-in-december-strong-fundamentals-weakening-ai-trade-may-sustain-foreign-buying",
+    "description": "FPI inflows into India reached Rs 30,683 crore in December, with strong economic fundamentals, robust corporate earnings and a weakening AI trade expected to sustain foreign buying.",
+    "source_id": "freepressjournal",
+    "pubDate": "2026-12-20 04:24:35"
   },
   {
-    "title": "Armstrong recasts Coinbase as an \u2018agentic finance company\u2019 built for AI agents",
-    "link": "https://www.coinspeaker.com/coinbase-agentic-finance-armstrong/",
-    "description": "Brian Armstrong says Coinbase is no longer just a crypto company and will aim to be the trusted financial account for AI agents, building on products it shipped in June. The post Armstrong recasts Coinbase as an \u2018agentic finance company\u2019 built for AI agents appeared first on Coinspeaker.",
-    "source_id": "coinspeaker",
-    "pubDate": "2026-12-19 23:15:57"
+    "title": "Young people fear AI is taking their jobs",
+    "link": "https://bdnews24.com/business/g778ca5dh3",
+    "description": "Young people fear AI is taking their jobs. Mounting evidence suggests they're right",
+    "source_id": "bdnews24",
+    "pubDate": "2026-12-20 04:22:25"
   },
   {
-    "title": "Traffic lights, planes and power grids: What a dangerous AI cyberattack could look like",
-    "link": "https://7news.com.au/news/cyber-attack/traffic-lights-planes-and-power-grids-what-a-dangerous-ai-cyberattack-could-look-like-c-23310179",
-    "description": "Experts warn the world could be weeks away from a dangerous AI-driven incident. But just how realistic is that threat and what could it look like?",
-    "source_id": "7news",
-    "pubDate": "2026-12-19 23:15:29"
+    "title": "KAIST Finds Quantum Materials Through Imperfect AI Teamwork",
+    "link": "https://www.miragenews.com/kaist-finds-quantum-materials-through-imperfect-1797903/",
+    "description": null,
+    "source_id": "miragenews",
+    "pubDate": "2026-12-20 04:20:47"
   }
 ]
