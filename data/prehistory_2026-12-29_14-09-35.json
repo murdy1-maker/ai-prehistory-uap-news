@@ -1,0 +1,37 @@
+[
+  {
+    "title": "When ancient eisdom finds new rhythm",
+    "link": "https://www.newindianexpress.com/cities/hyderabad/2026/Dec/29/when-ancient-eisdom-finds-new-rhythm",
+    "description": "With Ekam Chaturbhujam 5.0, Kuchipudi exponent Dr Priyanka Bharde reimagines timeless philosophical ideas through dance, bringing the stories of Krishna to audiences in a contemporary context",
+    "source_id": "newindianexpress",
+    "pubDate": "2026-12-29 00:30:00"
+  },
+  {
+    "title": "Humans, Vol. 7, Pages 1: A Bioarchaeological Turn? Bibliometric Mapping of Ancient DNA, Ancient Pathogen and Paleopathology Research, 2000\u20132025",
+    "link": "https://www.mdpi.com/2673-9461/7/1/1",
+    "description": "Ancient DNA (aDNA), ancient pathogen genomics and paleopathology are increasingly applied to the same archaeological remains, yet the literature that combines them has not been mapped from a verified corpus. We searched Scopus (2000\u20132025) with a query covering British and American spellings and mortuary terms. Each of the 1116 eligible records was screened on title and abstract by at least two independent screeners (agreement 88.7%; Cohen\u2019s \u03ba = 0.76), and 760 were included. Journal names, author names and cited references were cleaned before analysis with bibliometrix and VOSviewer. Annual output grew from five documents in 2000 to 98 in 2025, and eight journals, divided between archaeology and general science, published one third of the corpus. The United States, the United Kingdom and Germany led production, whereas Africa, South-East Asia and Central Asia appeared in only 5.0%, 1.1% and 1.1% of documents. Bibliographic coupling, keyword overlays and trend topics show one sequence: mitochondrial studies of early farmers, then genome-wide population history, then kinship and social organization within single cemeteries. We interpret this as a turn toward the burial community at the research front, although studies that combine aDNA with isotopic or paleopathological evidence have remained at about one fifth of the literature.",
+    "source_id": "mdpi",
+    "pubDate": "2026-12-29 00:00:00"
+  },
+  {
+    "title": "Romania\u2019s dancing bears pound the streets as ancient ritual returns for New Year",
+    "link": "https://www.newsbreak.com/wral-news-556047/5096467079265-romania-s-dancing-bears-pound-the-streets-as-ancient-ritual-returns-for-new-year",
+    "description": null,
+    "source_id": "newsbreak",
+    "pubDate": "2026-12-29 00:00:00"
+  },
+  {
+    "title": "Sensors, Vol. 27, Pages 166: Stochastic Parrots Rectifying OCR in Ancient Arabic Text",
+    "link": "https://www.mdpi.com/1424-8220/27/1/166",
+    "description": "Historical Arabic manuscripts contain valuable information, but their digitization remains challenging. Variations in handwriting, script styles, and document quality reduce the accuracy of optical character recognition (OCR) systems. This study evaluates a three-stage pipeline for recognizing historical Arabic handwriting. First, manuscript images are enhanced using exposure adjustment, noise reduction, and bicubic interpolation. Second, Tesseract is fine-tuned on synthetically generated Arabic text images. Third, a general-purpose large language model (LLM), Claude Opus 5.5, corrects the OCR output without task-specific training. The pipeline is evaluated on 40 annotated pages from eight historical Arabic manuscripts using Character Error Rate (CER) and Word Error Rate (WER). Basic Tesseract achieves 52.33% CER and 95.02% WER. Image preprocessing yields 49.92% CER, and the selected fine-tuned Tesseract configuration achieves 43.77%. LLM-based correction reduces CER to 34.35% and WER to 65.09%. The recent Kraken recognizer, trained on real and synthetic historical data, reaches 31.47% CER and 71.62% WER on the same pages. The proposed pipeline therefore reaches a CER 2.88 percentage points higher than Kraken and a lower WER, using only synthetic training data and no correction training. Qualitative analysis shows that the LLM repairs character confusions, word segmentation, and formulaic vocabulary, but cannot recover text missed by OCR and sometimes normalizes scribal spellings.",
+    "source_id": "mdpi",
+    "pubDate": "2026-12-29 00:00:00"
+  },
+  {
+    "title": "Gases from farm soils could undo part of the progress against ozone pollution as fossil fuel emissions fall",
+    "link": "https://www.newsbreak.com/earth-com-2402525/5096551106632-gases-from-farm-soils-could-undo-part-of-the-progress-against-ozone-pollution-as-fossil-fuel-emissions-fall",
+    "description": null,
+    "source_id": "newsbreak",
+    "pubDate": "2026-12-29 00:00:00"
+  }
+]
