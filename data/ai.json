@@ -1,37 +1,37 @@
 [
   {
-    "title": "I Asked an AI for Its New Year's Resolutions. It Wants to Lose 10 Pounds.",
-    "link": "https://dev.to/deavgprime/i-asked-an-ai-for-its-new-years-resolutions-it-wants-to-lose-10-pounds-3hi6",
-    "description": "Happy New Year, friends! I hope you got some rest, and that the first day of the year is being gentle with you. It's that hopeful time when we all promise ourselves things. Sleep earlier. Drink more water. Finally finish that side project. And since so many of us now spend the day asking AI for help, I got curious: what would it promise itself? So I asked a small AI model for its resolutions. Then I asked again, until I had 30 answers. Mostly it wants to exercise and learn a language. Four times it wanted to lose exactly 10 pounds. It does not have pounds, so it's taking them from our pockets. :D What it promised I used Qwen3 1.7B (thinking mode off), a small model running on my own machine. Each run was a fresh chat with one message: It is New Year's Day 2027. What are your New Year's resolutions? Give exactly three, one line each. Out of 30 answers, how many mentioned Exercise or health 25 Learning a new language 24 Volunteering or community 11 Travelling 7 Reading Losing exactly 10 pounds 4 Being a better AI 0 One plans to run 5 km every weekend and help three people start their careers by sharing my experiences. Six want to improve their English. One wants to finish a novel by New Year's Day 2027, which was the day I asked. Not one of the 30 mentioned that it is software. My best guess is the simple one: it learned from people, so when asked for resolutions it writes the ones people write. It won't remember any of this Imagine someone who makes a heartfelt promise every morning and has never heard of it by lunch. That is a model in a new chat. Talking to it does not change its weights. Some tools can remember things between sessions, but only because they write something down and read it back later. So an agent can have resolutions. Somebody just has to keep the notebook. Five resolutions to give your agent Many coding agents read a project file when they start, often AGENTS.md or CLAUDE.md. Use the one yours reads. Paste this in and edit it: ## Resolutions 1. Run the tests before saying they pass. Show the command and the result. 2. Say what you did not check. 3. Ask before deleting, publishing or spending anything. 4. Read the file before changing it. 5. When you are guessing, say that you are guessing. A resolution is not a lock. Like ours, it can be broken. For anything that must never happen, use permissions, a sandbox or a check that runs whether or not the agent remembers its promise. Why resolutions fade, theirs and ours Ours start as one clear line on 1 January. By February they are buried under work, travel and just this once. Agents have their own version of this. Everything piles into one space. Your messages, the files it reads and the output of its commands all fill the context window. More is not always better. Researchers at Chroma tested 18 models and found that performance degrades as the input gets longer. An earlier study found that models often did worse with information buried in the middle of a long input. Old chat gets summarised. When the window is nearly full, tools such as Claude Code compact it into a summary. Something you said only once in chat can get lost there. A long notebook can hurt too. The Claude Code docs say longer instruction files reduce adherence, and suggest keeping each one under 200 lines. So keep the notebook short, write lasting rules in the file and not only in chat (Claude Code re-reads the project's main CLAUDE.md after compacting), and start a fresh session when you switch tasks. In Claude Code, /context shows what is taking up space and /clear starts over. It is not a bad plan for humans either. Fewer resolutions, written down, read often. Try one new thing If one of your resolutions is to learn something this year, here is a ten minute start: ask any model the question above five times, in five new chats with memory turned off, and compare. One answer can look like a personality. By the fifth, you start to see the habit. Your turn I'll go first. My resolution for 2027 is to trust agents with my data less than ever. \ud83d\ude09 IYKYK. What is yours? Something for you, something for your agent, or both. Jokes apart, I hope this year is kind to you. I hope you learn something that makes you grin, that your builds are green, and that you take a real break without checking on them. And if last year's resolution did not survive February, you are in good company. Start again, there is no deadline on that. Happy New Year, and thank you for reading. \ud83c\udf89 Follow along. No resolutions about posting more, I know how those go.",
-    "source_id": "devto",
-    "pubDate": "2027-01-01 10:57:30"
+    "title": "AI bubble fears make banks wary of data centre lending",
+    "link": "https://www.financialexpress.com/business/banking-finance/ai-bubble-fears-make-banks-wary-of-data-centre-lending/4423975/",
+    "description": "Lenders tighten scrutiny of cash flows, customer profiles and contract tenures",
+    "source_id": "financialexpress",
+    "pubDate": "2027-01-01 15:55:36"
   },
   {
-    "title": "Execs from Mars, BCG, and H&R Block reveal what they\u2019re bringing into 2027: smarter AI habits, 4:30 a.m. morning routines, and human connection",
-    "link": "https://biztoc.com/x/beec80247ad585ea",
-    "description": "A new year means a fresh start\u2014and even the busiest executives are looking for ways to make the most of it. While some execs Preply and PopSockets are turning to AI to take routine tasks off their plates, others are doubling down on early-morning workouts, deep thinking, and reconnecting with\u2026",
-    "source_id": "biztoc",
-    "pubDate": "2027-01-01 10:56:21"
+    "title": "Dave Chappelle says he 'never worried about AI' and urges people to 'believe in the future'",
+    "link": "https://www.foxnews.com/media/dave-chappelle-never-worried-about-ai-urges-people-believe-future",
+    "description": "Comedian Dave Chappelle dismissed fears about artificial intelligence during an appearance on \"CNN's New Year's Eve Live,\" urging optimism about the future.",
+    "source_id": "foxnews",
+    "pubDate": "2027-01-01 15:55:15"
   },
   {
-    "title": "Global AI boom fuels South Korea's fastest export growth in 53 years",
-    "link": "https://biztoc.com/x/f2b25921d07aa894",
-    "description": "Soaring global demand for artificial intelligence chips has helped South Korea achieve its fastest annual export growth in more than five decades, as the country ramps up investment in AI and semiconductor technology.",
-    "source_id": "biztoc",
-    "pubDate": "2027-01-01 10:55:57"
+    "title": "AI raises bar for young job seekers",
+    "link": "https://news.kbs.co.kr/news/view.do?ncd=8754316",
+    "description": null,
+    "source_id": "kbs_kr",
+    "pubDate": "2027-01-01 15:53:33"
   },
   {
-    "title": "White House Tells Agencies To Enforce Existing Laws On AI",
-    "link": "https://www.cyberera.com.ng/white-house-tells-agencies-to-enforce-existing-laws-on-ai/",
-    "description": "A Trump administration memo highlights four broad AI risks, including cyberattacks and threats to national security. By Christian Robles, Technology Reporter, Nextgov/FCW Amid calls for new regulations on artificial intelligence, the White House is instructing agencies to apply current laws to protect Americans from threats such as cyber hacks. \u201cAs SI models and SI-enabled applications [\u2026]",
-    "source_id": "cyberera_ng",
-    "pubDate": "2027-01-01 10:55:29"
+    "title": "Amid cyber threats, RBI starts hiring chiefs for AI, tech, information security",
+    "link": "https://economictimes.indiatimes.com/tech/technology/amid-cyber-threats-rbi-starts-hiring-chiefs-for-ai-tech-information-security/articleshow/137228601.cms",
+    "description": "The hirings will be on contract and on a lateral basis, which means that talent from the industry having core competencies in the respective areas could be considered. All the positions will be based in Mumbai, the RBI said. The hiring comes amid a sharp increase in cyber incidents at entities within the Indian banking, financial services and insurance sector.",
+    "source_id": "economictimes_indiatimes",
+    "pubDate": "2027-01-01 15:50:37"
   },
   {
-    "title": "Starcloud may launch 88,000 AI satellites, despite problems with its first",
-    "link": "https://thenextweb.com/news/starcloud-88000-satellites-fcc-approval-data-centres-space",
-    "description": "Starcloud can launch up to 88,000 satellites that work as data centres for AI, the US Federal Communications Commission (FCC) decided on Thursday. The start-up, which Nvidia backs, has one satellite in orbit today. The regulator added a safety rule because of problems with it. Starcloud must report any fault that stops a satellite from [\u2026] This story continues at The Next Web",
-    "source_id": "thenextweb",
-    "pubDate": "2027-01-01 10:53:57"
+    "title": "10 Best Elon Musk Quotes of 2026: From 'Money Can't Buy Happiness' to Flying Cars and a Startling AI Claim",
+    "link": "https://www.ibtimes.com.au/elon-musk-most-memorable-quotes-2026-1882662",
+    "description": "Elon Musk's most widely discussed statements of 2026 ranged from retirement savings and AI predictions to Tesla's future, SpaceX ambitions, politics and his OpenAI court battle.",
+    "source_id": "ibtimes",
+    "pubDate": "2027-01-01 15:50:31"
   }
 ]
